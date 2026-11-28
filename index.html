@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aurora Studio — Design de movimento e produto digital</title>
-<meta name="description" content="Aurora Studio é um estúdio independente de design de movimento e produto digital em São Paulo. Interfaces, marcas e sites em que cada transição tem propósito.">
+<meta name="description" content="Aurora Studio — um estúdio independente de design de movimento e produto digital em São Paulo. Interfaces, marcas e sites em que cada transição tem propósito.">
 <meta name="theme-color" content="#07070a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff7a2f' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
@@ -97,6 +97,13 @@ html.has-cursor,html.has-cursor *{cursor:none!important}
 .menu-btn[aria-expanded="true"] .menu-lines::before{transform:translateY(3.25px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] .menu-lines::after{transform:translateY(-3.25px) rotate(-45deg)}
 @media (min-width:900px){.menu-btn{display:none}}
+/* Celular: só logo + menu na barra, 16px de respiro nas laterais, nada passa da largura da tela */
+@media (max-width:480px){
+  .nav-right .nav-cta{display:none}
+  .nav-inner.wrap{padding-inline:16px;gap:16px;max-width:100%}
+  .logo{min-width:0}
+  .nav-right,.menu-btn{flex-shrink:0}
+}
 
 /* Mobile menu */
 .menu{position:fixed;inset:0;z-index:55;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:110px var(--gutter) max(36px,env(safe-area-inset-bottom));clip-path:inset(0 0 100% 0);transition:clip-path .42s var(--ease-in-out)}
@@ -630,7 +637,7 @@ html:not(.js) .carousel-ui{display:none}
                     <rect y="300" width="400" height="100" fill="#110705"/>
                     <text x="64" y="104" fill="#ffe7d1" font-family="Inter Tight, sans-serif" font-weight="600" font-size="18" letter-spacing="6">CAIS</text>
                     <text x="336" y="104" text-anchor="end" fill="#ffe7d1" font-family="Instrument Serif, serif" font-style="italic" font-size="22">festival ’26</text>
-                    <text x="200" y="326" text-anchor="middle" fill="#ffe7d1" fill-opacity=".7" font-family="Inter Tight, sans-serif" font-size="10" letter-spacing="3">RECIFE · 14—16 MAR</text>
+                    <text x="200" y="326" text-anchor="middle" fill="#ffe7d1" fill-opacity=".7" font-family="Inter Tight, sans-serif" font-size="10" letter-spacing="3">RECIFE · 14–16 MAR</text>
                   </svg>
                 </div>
                 <span class="work-glare" aria-hidden="true"></span>
@@ -999,7 +1006,7 @@ html:not(.js) .carousel-ui{display:none}
         <ul class="footer-list">
           <li><a class="ulink" href="mailto:ola@aurorastudio.com.br">ola@aurorastudio.com.br</a></li>
           <li><a class="ulink" href="mailto:vagas@aurorastudio.com.br">vagas@aurorastudio.com.br</a></li>
-          <li><span>Vila Madalena, São Paulo — SP</span></li>
+          <li><span>Vila Madalena, São Paulo · SP</span></li>
         </ul>
       </div>
       <div>
@@ -1013,7 +1020,7 @@ html:not(.js) .carousel-ui{display:none}
       </div>
       <div>
         <h2 class="footer-h">Agora em São Paulo</h2>
-        <p class="clock"><time data-clock>--:--:--</time><small>UTC−3</small></p>
+        <p class="clock"><time data-clock>--:--:--</time><small>UTC-3</small></p>
         <p class="status" data-status>Horário de Brasília</p>
       </div>
     </div>
